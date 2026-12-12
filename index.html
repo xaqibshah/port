@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saqib | Computing educator and builder</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef2f6;--ink:#14263f;--mute:#4d607a;--line:#c3cfdd;--card:#fff;--led:#d62839;--off:#dbe2ea}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101b2d;--ink:#e8eef7;--mute:#9fb0c8;--line:#2c3e5b;--card:#17263d;--led:#ff5964;--off:#25354f}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Archivo,system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 22px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+header{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:70px}
+h1{font-size:clamp(4rem,13vw,8rem);line-height:.95;font-weight:800;letter-spacing:-.04em}
+header p{font-size:1.25rem;color:var(--mute);margin-top:20px;max-width:30em}
+.board{background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:24px;text-align:center}
+svg{width:110px;height:190px}
+svg path{stroke:var(--off);stroke-width:12;stroke-linecap:round;fill:none}
+svg path.on{stroke:var(--led)}
+.sw{display:flex;justify-content:center;gap:10px;margin:14px 0}
+button{width:48px;height:58px;font:800 1.2rem Archivo,sans-serif;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--led);outline-offset:3px}
+section{border-top:2px solid var(--ink);padding:34px 0 56px;display:grid;grid-template-columns:200px 1fr;gap:24px}
+h2{font-size:1.5rem;line-height:1.2}
+h3{font-size:1.1rem}
+ul{list-style:none;padding:0}
+li{padding:14px 0;border-bottom:1px solid var(--line)}
+li:first-child{padding-top:0}
+li p,.board small{color:var(--mute)}
+footer{border-top:2px solid var(--ink);padding:24px 0 40px;color:var(--mute)}
+@media(max-width:700px){header,section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="wrap"><a href="#about">About</a><a href="#teaching">Teaching</a><a href="#projects">Projects</a><a href="#skills">Skills</a></nav>
+
+<header class="wrap">
+  <div>
+    <h1>Saqib</h1>
+    <p>I create computing course material and lab work, design digital logic circuits, and build practical software tools.</p>
+  </div>
+  <div class="board">
+    <svg viewBox="0 0 110 190" role="img" aria-label="Seven segment display">
+      <path d="M26 15H84"/><path d="M95 26V84"/><path d="M95 106V164"/><path d="M26 175H84"/><path d="M15 106V164"/><path d="M15 26V84"/><path d="M26 95H84"/>
+    </svg>
+    <div class="sw"></div>
+    <small>Flip the switches: binary in, <span id="val" aria-live="polite"></span> out.</small>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="about">
+  <h2>About</h2>
+  <p>I’m affiliated with NU and work where hardware meets software: from logic gates and ICs to programming labs and interface design. I like things that are hands-on and can be tested, whether that’s a counter circuit or a calculator that runs from a single file.</p>
+</section>
+
+<section id="teaching">
+  <h2>Teaching material</h2>
+  <ul>
+    <li><h3>CIT &amp; Programming, Banoqabil</h3><p>Lab manuals covering Python basics, data structures, error handling, files, algorithms, Excel and AI for productivity.</p></li>
+    <li><h3>University computing labs</h3><p>Lab tasks on dynamic memory allocation in C and access control lists in Cisco Packet Tracer.</p></li>
+    <li><h3>Problem sets</h3><p>Scenario-based questions on heaps and digital comparators.</p></li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+  <ul>
+    <li><h3>Growth Ledger</h3><p>A self-contained investment calculator with monthly compounding, SVG charts and a year-by-year ledger.</p></li>
+    <li><h3>ISP billing and customer management</h3><p>High-fidelity desktop interface designs with light and dark admin dashboards.</p></li>
+    <li><h3>Elevator floor access control</h3><p>A 3-bit circuit built around the 7485 magnitude comparator.</p></li>
+    <li><h3>8-bit counters</h3><p>Cascaded 74193 ICs, with carry and borrow signals and timing diagrams.</p></li>
+    <li><h3>Smart home priority encoder</h3><p>An 8-to-3 encoder with an interactive SVG simulation.</p></li>
+    <li><h3>Audio selector</h3><p>A 4-to-1 multiplexer, from Boolean expression to step-by-step simulation.</p></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><h3>Digital electronics</h3><p>Logic design, TTL and CMOS ICs, Logic Works 5.</p></li>
+    <li><h3>Programming and networks</h3><p>Python, C, data structures and algorithms, Cisco Packet Tracer.</p></li>
+    <li><h3>Design and hardware</h3><p>Front-end development, UI/UX design, hardware troubleshooting.</p></li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">Saqib</footer>
+
+<script>
+const map=["abcdef","bc","abdeg","abcdg","bcfg","acdfg","acdefg","abc","abcdefg","abcdfg","abcefg","cdefg","adef","bcdeg","adefg","aefg"];
+const segs=document.querySelectorAll("svg path"),box=document.querySelector(".sw");
+let n=5;
+function show(){
+  segs.forEach((s,i)=>s.classList.toggle("on",map[n].includes("abcdefg"[i])));
+  box.querySelectorAll("button").forEach(b=>{const on=!!(n&b.dataset.bit);b.textContent=on?1:0;b.setAttribute("aria-pressed",on)});
+  document.getElementById("val").textContent=n.toString(16).toUpperCase();
+}
+[8,4,2,1].forEach(bit=>{
+  const b=document.createElement("button");
+  b.type="button";b.dataset.bit=bit;b.title="Bit worth "+bit;
+  b.onclick=()=>{n^=bit;show()};
+  box.appendChild(b);
+});
+show();
+</script>
+</body>
+</html>
